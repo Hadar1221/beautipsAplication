@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="#FFF0F5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BEAUTIPS"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#C75B87"
+        android:layout_marginTop="30dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="הוספת תמונה"
+        android:textSize="22sp"
+        android:textColor="#956078"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="28dp"/>
+
+    <ImageView
+        android:id="@+id/imagePreview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#F5C9DA"
+        android:scaleType="fitCenter"
+        android:contentDescription="תצוגה מקדימה של התמונה"/>
+
+    <Button
+        android:id="@+id/btnSource"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="בחירת מקור תמונה"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#C75B87"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"/>
+
+</LinearLayout>

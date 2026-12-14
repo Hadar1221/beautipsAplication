@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_add"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="הוספה"/>
+
+    <item
+        android:id="@+id/nav_shifts"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="פוסטים"/>
+
+    <item
+        android:id="@+id/nav_update"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="עדכון"/>
+
+    <item
+        android:id="@+id/nav_delete"
+        android:icon="@android:drawable/ic_menu_delete"
+        android:title="מחיקה"/>
+
+    <item
+        android:id="@+id/nav_salary"
+        android:icon="@android:drawable/btn_star_big_on"
+        android:title="לייקים"/>
+
+</menu>

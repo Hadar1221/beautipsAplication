@@ -1,19 +1,239 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    android:background="#FFF0F5">
 
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:background="#F5C9DA">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <ImageView
+            android:id="@+id/ivProfile"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@android:drawable/ic_menu_myplaces"
+            android:scaleType="centerCrop"
+            android:contentDescription="תמונת פרופיל"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="BEAUTIPS"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#A84C73"
+            android:gravity="center"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="יציאה"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#C75B87"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnImages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:text="הוספת תמונה"
+        android:textColor="#914463"
+        android:backgroundTint="#F5C9DA"/>
+
+    <ScrollView
+        android:id="@+id/formScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/formTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="הוספת פוסט"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#A84C73"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/formSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="מלאי את פרטי הפוסט"
+                android:textSize="16sp"
+                android:textColor="#956078"
+                android:gravity="center"
+                android:layout_marginBottom="24dp"/>
+
+            <EditText
+                android:id="@+id/date"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="קטגוריה"
+                android:inputType="text"
+                android:backgroundTint="#E5A0BA"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/startHour"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="כותרת הפוסט"
+                android:inputType="text"
+                android:backgroundTint="#E5A0BA"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/finishHour"
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:hint="תיאור הפוסט"
+                android:inputType="textMultiLine"
+                android:gravity="top|start"
+                android:backgroundTint="#E5A0BA"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/payment"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="מספר לייקים"
+                android:inputType="number"
+                android:backgroundTint="#E5A0BA"
+                android:layout_marginBottom="20dp"/>
+
+            <Button
+                android:id="@+id/btnInsert"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="פרסום פוסט"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:backgroundTint="#C75B87"/>
+
+            <Button
+                android:id="@+id/btnSelect"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="בחירת פוסט"
+                android:backgroundTint="#F5C9DA"
+                android:textColor="#914463"
+                android:visibility="gone"/>
+
+            <Button
+                android:id="@+id/btnUpdate"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="עדכון פוסט"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#C75B87"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <ScrollView
+        android:id="@+id/scrollContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <LinearLayout
+                android:id="@+id/searchLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <EditText
+                    android:id="@+id/etSearchDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:hint="חיפוש לפי קטגוריה"
+                    android:inputType="text"
+                    android:backgroundTint="#E5A0BA"/>
+
+                <Button
+                    android:id="@+id/btnSearch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="חיפוש"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#C75B87"/>
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnShowAll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="הצגת כל הפוסטים"
+                android:textColor="#914463"
+                android:backgroundTint="#F5C9DA"/>
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="מחיקת פוסט"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#C75B87"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/tvcontent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#914463"
+                android:textSize="16sp"/>
+
+            <LinearLayout
+                android:id="@+id/shiftListLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:itemIconTint="#C75B87"
+        app:itemTextColor="#A84C73"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_menu"/>
+
+</LinearLayout>

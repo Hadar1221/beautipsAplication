@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#FFF0F5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BEAUTIPS"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#C75B87"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="עולם היופי שלך"
+        android:textSize="18sp"
+        android:textColor="#956078"
+        android:layout_marginBottom="40dp"/>
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="כתובת מייל"
+        android:inputType="textEmailAddress"
+        android:backgroundTint="#E5A0BA"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="סיסמה"
+        android:inputType="textPassword"
+        android:backgroundTint="#E5A0BA"
+        android:padding="12dp"
+        android:layout_marginBottom="28dp"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="התחברות"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#C75B87"/>
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="הרשמה"
+        android:textSize="18sp"
+        android:textColor="#914463"
+        android:backgroundTint="#F5C9DA"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>
