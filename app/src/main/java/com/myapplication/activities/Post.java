@@ -1,4 +1,4 @@
-package com.myapplication;
+package com.myapplication.activities;
 
 public class Post {
 

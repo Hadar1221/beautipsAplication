@@ -1,4 +1,4 @@
-package com.myapplication;
+package com.myapplication.activities;
 
 import android.app.AlertDialog;
 import android.content.Intent;
@@ -19,11 +19,17 @@ import android.view.Gravity;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.example.beautips.R;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.firestore.DocumentSnapshot;
+;
+import com.myapplication.R;
+import com.myapplication.firebase.FirestoreDAO;
+import com.myapplication.firebase.FirestoreImageDAO;
+import com.myapplication.firebase.IFirestoreCallback;
+import com.myapplication.firebase.IFirestoreImageCallback;
+import com.myapplication.firebase.ImageUtils;
 
 import java.util.ArrayList;
 

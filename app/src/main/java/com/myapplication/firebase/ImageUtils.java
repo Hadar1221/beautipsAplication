@@ -1,4 +1,4 @@
-package com.myapplication;
+package com.myapplication.firebase;
 
 import android.content.Context;
 import android.graphics.Bitmap;

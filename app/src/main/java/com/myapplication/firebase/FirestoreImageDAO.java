@@ -1,4 +1,4 @@
-package com.myapplication;
+package com.myapplication.firebase;
 
 import androidx.annotation.NonNull;
 

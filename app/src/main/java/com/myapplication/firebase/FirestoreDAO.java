@@ -1,4 +1,4 @@
-package com.myapplication;
+package com.myapplication.firebase;
 
 import android.util.Log;
 
@@ -16,6 +16,7 @@ import com.google.firebase.firestore.CollectionReference;
 import com.google.firebase.firestore.FirebaseFirestoreException;
 import com.google.firebase.firestore.ListenerRegistration;
 import com.google.firebase.firestore.QuerySnapshot;
+import com.myapplication.activities.Post;
 
 import java.util.ArrayList;
 import java.util.HashMap;

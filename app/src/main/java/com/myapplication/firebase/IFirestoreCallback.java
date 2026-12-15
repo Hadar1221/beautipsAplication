@@ -1,4 +1,6 @@
-package com.myapplication;
+package com.myapplication.firebase;
+
+import com.myapplication.activities.Post;
 
 import java.util.ArrayList;
 

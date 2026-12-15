@@ -5,14 +5,14 @@ plugins {
 }
 
 android {
-    namespace = "com.example.beautips"
+    namespace = "com.myapplication"
 
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.beautips"
+        applicationId = "com.myapplication"
         minSdk = 34
         targetSdk = 37
         versionCode = 1

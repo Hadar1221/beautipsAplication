@@ -1,4 +1,4 @@
-package com.myapplication;
+package com.myapplication.firebase;
 
 public interface IFirestoreImageCallback<T> {
 

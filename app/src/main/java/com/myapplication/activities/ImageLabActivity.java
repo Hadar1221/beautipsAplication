@@ -1,4 +1,4 @@
-package com.myapplication;
+package com.myapplication.activities;
 
 import android.os.Bundle;
 import android.net.Uri;
@@ -19,7 +19,11 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import com.example.beautips.R;
+
+import com.myapplication.R;
+import com.myapplication.firebase.FirestoreImageDAO;
+import com.myapplication.firebase.IFirestoreImageCallback;
+import com.myapplication.firebase.ImageUtils;
 
 import java.io.IOException;
 
