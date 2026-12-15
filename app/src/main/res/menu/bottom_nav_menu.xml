@@ -2,28 +2,28 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
     <item
-        android:id="@+id/nav_add"
-        android:icon="@android:drawable/ic_input_add"
-        android:title="הוספה"/>
-
-    <item
         android:id="@+id/nav_shifts"
         android:icon="@android:drawable/ic_menu_gallery"
-        android:title="פוסטים"/>
+        android:title="בית"/>
 
     <item
         android:id="@+id/nav_update"
-        android:icon="@android:drawable/ic_menu_edit"
-        android:title="עדכון"/>
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="חיפוש"/>
+
+    <item
+        android:id="@+id/nav_add"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="יצירה"/>
 
     <item
         android:id="@+id/nav_delete"
-        android:icon="@android:drawable/ic_menu_delete"
-        android:title="מחיקה"/>
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Mix Studio"/>
 
     <item
         android:id="@+id/nav_salary"
-        android:icon="@android:drawable/btn_star_big_on"
-        android:title="לייקים"/>
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="פרופיל"/>
 
 </menu>

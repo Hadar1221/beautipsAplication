@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF0F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="Beautips"
+        android:fontFamily="cursive"
+        android:textSize="38sp"
+        android:textColor="#C75B87"
+        android:gravity="center"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/ivUserProfile"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:src="@android:drawable/ic_menu_myplaces"
+            android:background="#F5C9DA"
+            android:scaleType="centerCrop"
+            android:contentDescription="תמונת פרופיל"/>
+
+        <TextView
+            android:id="@+id/tvUserName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="הפרופיל שלי"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#873D61"
+            android:gravity="center"
+            android:paddingTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvUserEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="#956078"
+            android:gravity="center"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/tvPostsCount"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="—\nפוסטים"
+                android:textSize="18sp"
+                android:textColor="#873D61"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/tvSavedCount"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="—\nמועדפים"
+                android:textSize="18sp"
+                android:textColor="#873D61"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/tvLikedCount"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="—\nאהבתי"
+                android:textSize="18sp"
+                android:textColor="#873D61"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="6dp">
+
+        <Button
+            android:id="@+id/btnMyPosts"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="הפוסטים שלי"
+            android:textSize="12sp"
+            android:textColor="#873D61"
+            android:backgroundTint="#F5C9DA"/>
+
+        <Button
+            android:id="@+id/btnSavedPosts"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="מועדפים"
+            android:textSize="12sp"
+            android:textColor="#873D61"
+            android:backgroundTint="#F5C9DA"/>
+
+        <Button
+            android:id="@+id/btnLikedPosts"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="אהבתי"
+            android:textSize="12sp"
+            android:textColor="#873D61"
+            android:backgroundTint="#F5C9DA"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvEmptyProfile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#956078"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="12dp"
+        android:visibility="gone"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvProfilePosts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="6dp"
+        android:clipToPadding="false"/>
+
+    <Button
+        android:id="@+id/btnProfileLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:text="התנתקות"
+        android:textColor="#873D61"
+        android:backgroundTint="#F5C9DA"/>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:itemIconTint="#C75B87"
+        app:itemTextColor="#A84C73"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_menu"/>
+
+</LinearLayout>

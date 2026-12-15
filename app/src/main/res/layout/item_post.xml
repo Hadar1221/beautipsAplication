@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <ImageView
+        android:id="@+id/ivPostImage"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="centerCrop"
+        android:background="#F5C9DA"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:contentDescription="תמונת הפוסט"/>
+
+    <TextView
+        android:id="@+id/tvPostTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#873D61"
+        android:paddingTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tvPostCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="13sp"
+        android:textColor="#956078"
+        android:paddingTop="3dp"/>
+
+    <TextView
+        android:id="@+id/tvPostLikes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="♡ 0"
+        android:textSize="19sp"
+        android:textColor="#C75B87"
+        android:paddingTop="5dp"
+        android:paddingBottom="10dp"/>
+
+</LinearLayout>

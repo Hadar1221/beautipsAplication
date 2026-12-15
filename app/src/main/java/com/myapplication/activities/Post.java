@@ -2,14 +2,24 @@ package com.myapplication.activities;
 
 public class Post {
 
+    private String postId;
     private String category;
     private String title;
     private String description;
-    private int likes;
     private String imageUrl;
     private String userId;
+    private int likes;
 
-    public Post() {}
+    public Post() {
+    }
+
+    public String getPostId() {
+        return postId;
+    }
+
+    public void setPostId(String postId) {
+        this.postId = postId;
+    }
 
     public String getCategory() {
         return category;
@@ -35,14 +45,6 @@ public class Post {
         this.description = description;
     }
 
-    public int getLikes() {
-        return likes;
-    }
-
-    public void setLikes(int likes) {
-        this.likes = likes;
-    }
-
     public String getImageUrl() {
         return imageUrl;
     }
@@ -59,13 +61,19 @@ public class Post {
         this.userId = userId;
     }
 
+    public int getLikes() {
+        return likes;
+    }
+
+    public void setLikes(int likes) {
+        this.likes = likes;
+    }
+
     @Override
     public String toString() {
-        return "\n\n****************************\nקטגוריה: "
-                + this.getCategory()
-                + "\nכותרת: " + this.getTitle()
-                + "\nתיאור: " + this.getDescription()
-                + "\nלייקים: " + this.getLikes()
-                + "\n****************************\n\n";
+        return "קטגוריה: " + category
+                + "\nכותרת: " + title
+                + "\nתיאור: " + description
+                + "\nלייקים: " + likes;
     }
 }

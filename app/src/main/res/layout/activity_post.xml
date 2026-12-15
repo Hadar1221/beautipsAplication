@@ -1,10 +1,143 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".Post">
+    android:orientation="vertical"
+    android:background="#FFF0F5">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@android:drawable/ic_menu_revert"
+            android:backgroundTint="#F5C9DA"
+            android:tint="#873D61"
+            android:contentDescription="חזרה"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Beautips"
+            android:fontFamily="cursive"
+            android:textSize="38sp"
+            android:textColor="#C75B87"
+            android:gravity="center"/>
+
+        <View
+            android:layout_width="45dp"
+            android:layout_height="45dp"/>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/ivFullPost"
+                android:layout_width="match_parent"
+                android:layout_height="420dp"
+                android:scaleType="fitCenter"
+                android:background="#F5C9DA"
+                android:src="@android:drawable/ic_menu_gallery"
+                android:contentDescription="תמונת הפוסט"/>
+
+            <TextView
+                android:id="@+id/tvFullLikes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="♡ 0"
+                android:textSize="26sp"
+                android:textColor="#C75B87"
+                android:paddingTop="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp">
+
+                <Button
+                    android:id="@+id/btnLike"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="5dp"
+                    android:text="♡ אהבתי"
+                    android:textSize="16sp"
+                    android:textColor="#873D61"
+                    android:backgroundTint="#F5C9DA"/>
+
+                <Button
+                    android:id="@+id/btnSave"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="5dp"
+                    android:text="שמירה למועדפים"
+                    android:textSize="14sp"
+                    android:textColor="#873D61"
+                    android:backgroundTint="#F5C9DA"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvFullTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#873D61"
+                android:paddingTop="12dp"/>
+
+            <TextView
+                android:id="@+id/tvFullCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="#C75B87"
+                android:paddingTop="8dp"/>
+
+            <TextView
+                android:id="@+id/tvFullDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:textColor="#873D61"
+                android:paddingTop="18dp"
+                android:paddingBottom="20dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:itemIconTint="#C75B87"
+        app:itemTextColor="#A84C73"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_menu"/>
+
+</LinearLayout>

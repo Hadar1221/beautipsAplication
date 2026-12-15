@@ -1,50 +1,107 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center_horizontal"
-    android:padding="24dp"
     android:background="#FFF0F5">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="BEAUTIPS"
-        android:textSize="36sp"
-        android:textStyle="bold"
-        android:textColor="#C75B87"
-        android:layout_marginTop="30dp"/>
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="הוספת תמונה"
-        android:textSize="22sp"
-        android:textColor="#956078"
-        android:layout_marginTop="12dp"
-        android:layout_marginBottom="28dp"/>
-
-    <ImageView
-        android:id="@+id/imagePreview"
+    <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:background="#F5C9DA"
-        android:scaleType="fitCenter"
-        android:contentDescription="תצוגה מקדימה של התמונה"/>
+        android:fillViewport="true">
 
-    <Button
-        android:id="@+id/btnSource"
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Beautips"
+                android:gravity="center"
+                android:fontFamily="cursive"
+                android:textSize="40sp"
+                android:textColor="#C75B87"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="יצירת פוסט חדש"
+                android:gravity="center"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:textColor="#873D61"
+                android:layout_marginBottom="20dp"/>
+
+            <ImageView
+                android:id="@+id/imagePreview"
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:background="#F5C9DA"
+                android:src="@android:drawable/ic_menu_gallery"
+                android:scaleType="centerCrop"
+                android:contentDescription="תמונת הפוסט"/>
+
+            <Button
+                android:id="@+id/btnSource"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="בחירת תמונה"
+                android:textColor="#873D61"
+                android:backgroundTint="#F5C9DA"
+                android:layout_marginTop="12dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerCategory"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="12dp"/>
+
+            <EditText
+                android:id="@+id/etPostTitle"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="כותרת"
+                android:inputType="text"
+                android:backgroundTint="#E5A0BA"/>
+
+            <EditText
+                android:id="@+id/etPostDescription"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:hint="תיאור הפוסט"
+                android:inputType="textMultiLine"
+                android:gravity="top|start"
+                android:backgroundTint="#E5A0BA"/>
+
+            <Button
+                android:id="@+id/btnPublish"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="פרסום פוסט"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:backgroundTint="#C75B87"
+                android:layout_marginTop="20dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
         android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:text="בחירת מקור תמונה"
-        android:textSize="18sp"
-        android:textColor="#FFFFFF"
-        android:backgroundTint="#C75B87"
-        android:layout_marginTop="24dp"
-        android:layout_marginBottom="24dp"/>
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        app:itemIconTint="#C75B87"
+        app:itemTextColor="#A84C73"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_menu"/>
 
 </LinearLayout>
