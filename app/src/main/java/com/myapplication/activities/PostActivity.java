@@ -37,6 +37,7 @@ public class PostActivity extends AppCompatActivity {
 
     private Button btnLike;
     private Button btnSave;
+    private Button btnSaveToFolder;
 
     private BottomNavigationView bottomNavigation;
 
@@ -94,6 +95,9 @@ public class PostActivity extends AppCompatActivity {
 
         btnSave = findViewById(R.id.btnSave);
 
+        btnSaveToFolder =
+                findViewById(R.id.btnSaveToFolder);
+
         bottomNavigation =
                 findViewById(R.id.bottomNavigation);
 
@@ -143,11 +147,21 @@ public class PostActivity extends AppCompatActivity {
 
         btnSave.setEnabled(false);
 
+        btnSaveToFolder.setEnabled(
+                postId != null && !postId.isEmpty());
+
         loadActions();
 
         btnLike.setOnClickListener(view -> toggleLike());
 
         btnSave.setOnClickListener(view -> toggleSave());
+
+        // שמירת הפוסט בתיקיית השראה
+
+        btnSaveToFolder.setOnClickListener(view -> {
+
+            openInspirationFolders();
+        });
 
         findViewById(R.id.btnBack)
                 .setOnClickListener(view -> finish());
@@ -453,6 +467,31 @@ public class PostActivity extends AppCompatActivity {
                     Color.parseColor("#873D61"));
         }
     }
+
+    // מעבר לתיקיות ההשראה עם מזהה הפוסט
+
+    private void openInspirationFolders() {
+
+        if (postId == null || postId.isEmpty()) {
+
+            Toast.makeText(
+                    this,
+                    "לא נמצא מזהה לפוסט",
+                    Toast.LENGTH_SHORT).show();
+
+            return;
+        }
+
+        Intent intent = new Intent(
+                PostActivity.this,
+                FoldersActivity.class);
+
+        intent.putExtra("postIdToSave", postId);
+
+        startActivity(intent);
+    }
+
+    // טיפול בשגיאות
 
     private void showError(Exception error) {
 

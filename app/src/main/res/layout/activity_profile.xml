@@ -130,6 +130,26 @@
 
     </LinearLayout>
 
+    <!-- כניסה לתיקיות ההשראה -->
+
+    <Button
+        android:id="@+id/btnInspirationFolders"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="8dp"
+        android:text="תיקיות ההשראה שלי"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#C75B87"
+        android:drawableStart="@android:drawable/ic_menu_agenda"
+        android:drawableTint="#FFFFFF"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:textAllCaps="false"/>
+
     <TextView
         android:id="@+id/tvEmptyProfile"
         android:layout_width="match_parent"

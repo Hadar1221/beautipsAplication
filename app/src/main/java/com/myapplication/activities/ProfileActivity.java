@@ -48,6 +48,7 @@ public class ProfileActivity extends AppCompatActivity {
     private Button btnMyPosts;
     private Button btnSavedPosts;
     private Button btnLikedPosts;
+    private Button btnInspirationFolders;
 
     private RecyclerView rvProfilePosts;
 
@@ -128,6 +129,9 @@ public class ProfileActivity extends AppCompatActivity {
         btnLikedPosts =
                 findViewById(R.id.btnLikedPosts);
 
+        btnInspirationFolders =
+                findViewById(R.id.btnInspirationFolders);
+
         rvProfilePosts =
                 findViewById(R.id.rvProfilePosts);
 
@@ -193,6 +197,15 @@ public class ProfileActivity extends AppCompatActivity {
 
             showSelectedPosts();
         });
+
+        // מעבר לתיקיות ההשראה
+
+        btnInspirationFolders.setOnClickListener(view -> {
+
+            openInspirationFolders();
+        });
+
+        // התנתקות
 
         findViewById(R.id.btnProfileLogout)
                 .setOnClickListener(view -> logout());
@@ -423,6 +436,17 @@ public class ProfileActivity extends AppCompatActivity {
             button.setTextColor(
                     Color.parseColor("#873D61"));
         }
+    }
+
+    // פתיחת תיקיות ההשראה
+
+    private void openInspirationFolders() {
+
+        Intent intent = new Intent(
+                ProfileActivity.this,
+                FoldersActivity.class);
+
+        startActivity(intent);
     }
 
     // רענון הנתונים בחזרה לפרופיל
